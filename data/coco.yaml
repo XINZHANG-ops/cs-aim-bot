@@ -1,0 +1,6 @@
+path: ..\\..\\..\\..\\  # dataset root dir
+train: D:\python\MicrosoftCOCO\train
+val: D:\python\MicrosoftCOCO\valid
+
+nc: 1
+names: ['person']

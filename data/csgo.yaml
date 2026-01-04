@@ -1,0 +1,19 @@
+# path: ..\\..\\..\\..\\  # dataset root dir
+# train: D:\python\csgo\train
+# val: D:\python\csgo\test
+
+# nc: 2
+# names: ['T', 'CT']
+
+# ROOT directory of your dataset (optional)
+path: E:/ObjectDetection/data/csgo/csgo
+
+# Train & Val images
+train: E:/ObjectDetection/data/csgo/csgo/train
+val: E:/ObjectDetection/data/csgo/csgo/test
+
+# Number of classes
+nc: 2
+
+# Class names
+names: ['T', 'CT']

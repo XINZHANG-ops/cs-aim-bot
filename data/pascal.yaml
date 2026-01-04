@@ -1,0 +1,7 @@
+path: ..\\..\\..\\..\\  # dataset root dir
+train: D:\\python\\Yolov5\\Pascal2012\\train  
+val: D:\\python\\Yolov5\\Pascal2012\\valid
+
+# Classes
+nc: 20
+names: ['aeroplane', 'bicycle', 'bird', 'boat', 'bottle', 'bus', 'car', 'cat', 'chair', 'cow', 'diningtable', 'dog', 'horse', 'motorbike', 'person', 'pottedplant', 'sheep', 'sofa', 'train', 'tvmonitor']
